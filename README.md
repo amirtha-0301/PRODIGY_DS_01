@@ -1,18 +1,33 @@
-import pandas as pd
-import matplotlib.pyplot as plt
-df = pd.read_csv("Mall_Customers.csv")
-df.head()
-df.columns
-plt.figure(figsize=(8,5))
-plt.hist(df['Age'], bins=10)
-plt.title("Age Distribution of Mall Customers")
-plt.xlabel("Age")
-plt.ylabel("Number of Customers")
-plt.show()
-df['Gender'].value_counts().plot(kind='bar', figsize=(6,4))
-plt.title("Gender Distribution of Mall Customers")
-plt.xlabel("Genre")
-plt.ylabel("Number of Customers")
-plt.show()
+# Task 01 – Data Visualization
+
+## Objective
+To create visualizations such as bar charts and histograms to understand the distribution of variables in a dataset.
+
+## Dataset
+Mall Customers Dataset
+
+## Tools Used
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+## Work Performed
+- Loaded and explored the Mall Customers dataset
+- Analyzed customer attributes such as age, gender, and spending score
+- Created bar charts and histograms to visualize data distribution
+- Interpreted insights from the visualizations
+
+## Output Screenshots
+The following screenshots demonstrate the visualizations created during the analysis:
+
+- Screenshot 1: Distribution of customer age
+- Screenshot 2: Gender-wise customer distribution
+- Screenshot 3: Spending score distribution
+
+## Conclusion
+This task enhanced my understanding of how data visualization techniques help in analyzing and presenting customer data effectively.
+
 
 
